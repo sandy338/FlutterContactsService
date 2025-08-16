@@ -1,6 +1,5 @@
 # flutter_contacts_service
-
-[![StandWithPalestine](https://raw.githubusercontent.com/TheBSD/StandWithPalestine/main/badges/StandWithPalestine.svg)](https://github.com/TheBSD/StandWithPalestine/blob/main/docs/README.md) [![Pub Package](https://img.shields.io/pub/v/flutter_contacts_service.svg)](https://pub.dev/packages/flutter_contacts_service)
+(https://github.com/TheBSD/StandWithPalestine/blob/main/docs/README.md) [![Pub Package](https://img.shields.io/pub/v/flutter_contacts_service.svg)](https://pub.dev/packages/flutter_contacts_service)
 
 A Flutter plugin for managing device contacts with enhanced features. This package provides a simple and efficient way to access, create, update and delete contacts on both Android and iOS platforms.
 
@@ -171,8 +170,4 @@ try {
 
 Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
 
-## Support
 
-If you find this plugin helpful, consider supporting me:
-
-[![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/guidelines/download-assets-sm-1.svg)](https://buymeacoffee.com/is10vmust)
